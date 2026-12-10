@@ -5,8 +5,8 @@ const About = () => {
     <>
       <section className="metric-strip" aria-label="Professional highlights">
         <div>
-          <strong>10+ yrs</strong>
-          <span>MarTech and delivery experience</span>
+          <strong>11+ yrs</strong>
+          <span>professional experience</span>
         </div>
         <div>
           <strong>3 channels</strong>
