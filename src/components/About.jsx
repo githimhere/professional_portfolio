@@ -29,8 +29,8 @@ const About = () => {
         </div>
         <p>
           I connect delivery, operations, data, and campaign execution so marketing teams
-          can move faster without losing quality, governance, or visibility.{' '}
-          <a href="/about/" style={{ color: 'inherit', textDecoration: 'underline' }}>More about Vishal</a>
+          can move faster without losing quality, governance, or visibility.<br />
+          <a href="/about/" style={{ display: 'inline-block', marginTop: '1rem', fontSize: '1rem', color: 'var(--text, #fff)', textDecoration: 'underline', textUnderlineOffset: '4px' }}>More about Vishal</a>
         </p>
       </section>
     </>
